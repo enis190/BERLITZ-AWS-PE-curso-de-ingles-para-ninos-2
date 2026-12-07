@@ -1,1 +1,1 @@
-# BERLITZ-AWS-PE-curso-de-ingles-para-ninos-2
+# BERLITZ-AWS-PE-curso-de-ingles-para-ninos
